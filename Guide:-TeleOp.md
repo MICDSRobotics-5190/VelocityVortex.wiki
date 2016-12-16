@@ -37,11 +37,23 @@ So to do that, we just declare an object like normal, of whatever we need. Their
     private DcMotor leftMotor = null;
     private DcMotor rightMotor = null;
 
-    private Servo spinner = null;
-    private CRServo hitter = null;
+    private CRServo spinner = null;
+    private Servo hitter = null;
 
 Now we can go into the initialization. 
 
 ## Initialization
 
-Initialization is the first time 
+Initialization is the first time we're really going to have to think. Now is the time we're going to link those objects we just created to actual hardware connected to the robot (based on the configuration file). Remember what we put inside the strings, because that's the key to linking this to that configuration file, which we will create at the end.
+
+### Assigning our objects to real objects
+To do that, we'll set the objects equal to one of these statements: `hardwareMap.<object type>.get("<name in config>");`, which effectively just sets the object to the actual object in real life that we need it to be. All the motor values and positions and everything matches up with what's happening in real life, so the object in the code basically becomes the object in real life for all of our purposes. Now we can work with those values.
+
+The whole statements should look like this:
+
+    leftMotor = hardwareMap.dcMotor.get("left motor");
+    spinner = hardwareMap.crservo.get("spinner");
+
+### Preparing the motors and servos
+
+Now that they're set up, it's a good idea to prepare them to actually be used. Technically this step isn't required, as there are many other ways to get the motors working properly, but it's a lot easier to reverse directions and set modes here to make the code easier to read and change.
