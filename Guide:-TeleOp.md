@@ -41,3 +41,7 @@ So to do that, we just declare an object like normal, of whatever we need. Their
     private CRServo hitter = null;
 
 Now we can go into the initialization. 
+
+## Initialization
+
+Initialization is the first time 
