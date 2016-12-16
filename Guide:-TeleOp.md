@@ -4,21 +4,23 @@
 ## Import Statements
 There are a lot of things you'll probably want to import, but you'll almost always want some of these:
 
-`import com.qualcomm.robotcore.eventloop.opmode.Disabled;`  
-`import com.qualcomm.robotcore.eventloop.opmode.OpMode;`  
-`import com.qualcomm.robotcore.eventloop.opmode.TeleOp;`  
-`import com.qualcomm.robotcore.hardware.DcMotor;`  
-`import com.qualcomm.robotcore.hardware.CRServo;`  
-`import com.qualcomm.robotcore.hardware.Servo;`  
-`import com.qualcomm.robotcore.hardware.DcMotorSimple;`  
-`import com.qualcomm.robotcore.hardware.HardwareMap;`  
-`import com.qualcomm.robotcore.util.ElapsedTime;`
+    import com.qualcomm.robotcore.eventloop.opmode.Disabled;  
+    import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+    import com.qualcomm.robotcore.eventloop.opmode.TeleOp;  
+    import com.qualcomm.robotcore.hardware.DcMotor;
+    import com.qualcomm.robotcore.hardware.CRServo;
+    import com.qualcomm.robotcore.hardware.Servo;
+    import com.qualcomm.robotcore.hardware.DcMotorSimple;
+    import com.qualcomm.robotcore.hardware.HardwareMap;
+    import com.qualcomm.robotcore.util.ElapsedTime;
 
 Android Studio will also usually prompt you if something's not imported.
 
 ## Making the Class
 
-For Teleop, you start with this: `@TeleOp(name="<What you want it to show as on the app>", group="<The group you want it in (useful for sorting and grouping)>")`  
+For Teleop, you start with this: 
+
+`@TeleOp(name="<What you want it to show as on the app>", group="<The group you want it in (useful for sorting and grouping)>")`  
 
 You can add `@Disabled` if you want it to not show up in the app. Then you start it off with your actual class declaration:
 
