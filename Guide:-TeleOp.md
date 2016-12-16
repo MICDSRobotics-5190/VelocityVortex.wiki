@@ -26,3 +26,16 @@ You can add `@Disabled` if you want it to not show up in the app. Then you start
 
 You could also just copy the one of the template Opmodes from \ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples
 
+## Declaring Hardware
+
+To use motors, we need to somehow find a way to send voltages to the Core Power Distribution Module... luckily, FIRST's whole app comes with a lot of tools that we just imported to help us do that. All we need to do is declare the objects that we want to use; their objects do a lot of the work behind the scenes.
+
+So to do that, we just declare an object like normal, of whatever we need. Their value should be set to null in the class, because it's better to get the hardware values after initializing so that you can change the configuration file on the fly. It'll look something like this:
+
+    private DcMotor leftMotor = null;
+    private DcMotor rightMotor = null;
+
+    private Servo spinner = null;
+    private CRServo hitter = null;
+
+Now we can go into the initialization. 
