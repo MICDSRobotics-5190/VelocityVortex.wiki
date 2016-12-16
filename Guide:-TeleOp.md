@@ -49,7 +49,7 @@ Initialization is the first time we're really going to have to think. Now is the
 ### Assigning our objects to real objects
 To do that, we'll set the objects equal to one of these statements: `hardwareMap.<object type>.get("<name in config>");`, which effectively just sets the object to the actual object in real life that we need it to be. All the motor values and positions and everything matches up with what's happening in real life, so the object in the code basically becomes the object in real life for all of our purposes. Now we can work with those values.
 
-The whole statements should look like this:
+The whole statements should look something like this:
 
     leftMotor = hardwareMap.dcMotor.get("left motor");
     spinner = hardwareMap.crservo.get("spinner");
@@ -57,3 +57,13 @@ The whole statements should look like this:
 ### Preparing the motors and servos
 
 Now that they're set up, it's a good idea to prepare them to actually be used. Technically this step isn't required, as there are many other ways to get the motors working properly, but it's a lot easier to reverse directions and set modes here to make the code easier to read and change.
+
+The first big thing is to set the motor directions. They can eithe rbe forward or reverse, and it's really difficult to know which one you should use before you test, so I reccomend just picking one and seeing if it's correct when you test for the first time. ANyway, to set, you're going to use `setDirection()`, a method in DcMotor. We don't really need to understand how this functions directly (although if you're really interested and have nothing bette rto do you could probably dig it up somehow), but we do need to understand how to use it.
+
+To use it, you call it on a DcMotor object, with a direction in its parameter. The two directions we have are:
+    DcMotor.Direction.REVERSE
+    DcMotor.Direction.FORWARD
+two constants that correspond to forwards and backwards. After you're done, the whole statement should look something like this:
+    leftMotor.setDirection(DcMotor.Direction.REVERSE);
+    rightMotor.setDirection(DcMotor.Direction.FORWARD);
+yea
