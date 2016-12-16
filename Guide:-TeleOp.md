@@ -1,5 +1,5 @@
 # Making a Driver-Controlled OpMode
-**_Important Documentation: file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html_**
+**_Important Documentation: `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html`_**
 
 ## Import Statements
 There are a lot of things you'll probably want to import, but you'll almost always want some of these:
@@ -26,7 +26,7 @@ You can add `@Disabled` if you want it to not show up in the app. Then you start
 
 `public class driveTest extends OpMode { ... }`
 
-You could also just copy the one of the template Opmodes from \ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples
+You could also just copy the one of the template Opmodes from `\ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples`
 
 ## Declaring Hardware
 
