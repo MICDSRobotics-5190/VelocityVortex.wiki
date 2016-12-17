@@ -74,9 +74,11 @@ two constants that correspond to forward and backward. After you're done, the wh
 
 #### Setting Modes
 
-The other big thing is to set the all the motors' modes. There are three big modes for us to keep in mind:
+The other big thing is to set the all the motors' modes. There are a few big modes for us to keep in mind:
 
 * `DcMotor.RunMode.RUN_WITHOUT_ENCODER` - This is probably the most common mode for using during Tele-op, which is simply running without any extra interference or data from encoders that may or may not be attached to the motors. Using `setPower()` directly translates to the voltage needed for the motors (0 is the min, 1 is the max; negative values move it in reverse)
 * `DcMotor.RunMode.RUN_USING_ENCODER` - Probably not too common during TeleOp, but still definitely important to cover. The motors use encoder values and a set max speed to run at specific velocities. This allows for very precise movement, but because TeleOp is controlled by a driver, it's usually easier and more consistent to just ignore them since joysticks can get the same result with or without encoders. Requires an encoder.
-* `DcMotor.RunMode.RUN_TO_POSITION` - Very niche uses in TeleOp. Thsi forces the motors to rotate in whatever direction is necessary to get to a certain position. There's usually no need during TeleOp when you can just drive it to whatever position you need, but it's possible that this could be used for other motors seperate from the drivetrain. Requires an encoder.
-* `DcMotor.RunMode.STOP_AND_RESET_ENCODERS` - 
+* `DcMotor.RunMode.RUN_TO_POSITION` - Very niche uses in TeleOp. This forces the motors to rotate in whatever direction is necessary to get to a certain position. There's usually no need during TeleOp when you can just drive it to whatever position you need, but it's possible that this could be used for other motors separate from the drivetrain. Requires an encoder.
+* `DcMotor.RunMode.STOP_AND_RESET_ENCODERS` - This mode isn't really intended for use with motors for extended periods of time. It's just used inside of TeleOp or Autonomous programs to reset the encoder values to 0 (doesn't move the wheels, just sets the current state as the new 0) and stops the motors. You have to set them to something else after if you want to use them. Requires an encoder.
+
+And that's all of them. So, once you pick the one you think would be most suited for the program, we can actually set it. It's going to be very similar to setting the direction, just this time we're using `setMode()`.
