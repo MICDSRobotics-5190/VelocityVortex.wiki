@@ -26,7 +26,7 @@ You can add `@Disabled` if you want it to not show up in the app. Then you start
 
 `public class driveTest extends OpMode { ... }`
 
-You could also just copy the one of the template Opmodes from `\ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples`
+You could also just copy the one of the template Opmodes from `\ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples` - Look for an iterative OpMode template.
 
 ## Declaring Hardware
 
@@ -81,4 +81,13 @@ The other big thing is to set the all the motors' modes. There are a few big mod
 * `DcMotor.RunMode.RUN_TO_POSITION` - Very niche uses in TeleOp. This forces the motors to rotate in whatever direction is necessary to get to a certain position. There's usually no need during TeleOp when you can just drive it to whatever position you need, but it's possible that this could be used for other motors separate from the drivetrain. Requires an encoder.
 * `DcMotor.RunMode.STOP_AND_RESET_ENCODERS` - This mode isn't really intended for use with motors for extended periods of time. It's just used inside of TeleOp or Autonomous programs to reset the encoder values to 0 (doesn't move the wheels, just sets the current state as the new 0) and stops the motors. You have to set them to something else after if you want to use them. Requires an encoder.
 
-And that's all of them. So, once you pick the one you think would be most suited for the program, we can actually set it. It's going to be very similar to setting the direction, just this time we're using `setMode()`.
+And that's all of them. So, once you pick the one you think would be most suited for the program, we can actually set it. It's going to be very similar to setting the direction, just this time we're using `setMode()`. The end result will be something like this:
+
+    leftMotor.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
+    rightMotor.setMode(DcMotor.RunMode.RUN_TO_POSITION);
+
+You're all set now! Time to get into the fun stuff!
+
+## The Loop
+
+swag yo
