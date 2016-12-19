@@ -22,13 +22,13 @@ Android Studio will also usually prompt you if something's not imported.
 
 For Teleop, you start with this: 
 
-`@TeleOp(name="<What you want it to show as on the app>", group="<The group you want it in (useful for sorting and grouping)>")`  
+`@Autonomous(name="<What you want it to show as on the app>", group="<The group you want it in (useful for sorting and grouping)>")`  
 
 You can add `@Disabled` if you want it to not show up in the app. Then you start it off with your actual class declaration:
 
-`public class driveTest extends OpMode { ... }`
+`public class selfDriving extends LinearOpMode { ... }`
 
-You could also just copy the one of the template Opmodes from `\ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples` - Look for an iterative OpMode template.
+You could also just copy the one of the template Opmodes from `\ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples` - Look for a linear OpMode template.
 
 ## Declaring Hardware
 
