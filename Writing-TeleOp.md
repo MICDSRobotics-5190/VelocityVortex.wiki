@@ -2,7 +2,7 @@
 **_Important Documentation:_**
 
 * `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html` (Everything)
-* `file:///C:/Users/babel/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/com/qualcomm/robotcore/eventloop/opmode/OpMode.html` (TeleOp)
+* `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/com/qualcomm/robotcore/eventloop/opmode/OpMode.html` (TeleOp)
 
 ## Import Statements
 There are a lot of things you'll probably want to import, but you'll almost always want some of these:
