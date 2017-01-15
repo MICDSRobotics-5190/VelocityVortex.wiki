@@ -18,3 +18,7 @@ Once you're there, click on JDK.
 
 ![Java Development Kit](http://i.imgur.com/i2Augw9.png)
 
+There will be a lot of versions for you to pick from on the page that follows. Just click Accept License Agreement and pick the one that corresponds to your computer. Probably one of the Windows ones, and most likely the x64 one. You can tell if you need x64 or x86 by going into System Properties or About Your PC on Windows, Somewhere in System Preferences on Mac, and if you're on Linux, you probably don't need me to tell you. :)
+
+![Downloads](http://i.imgur.com/jB4ht4o.png)
+
