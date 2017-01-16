@@ -46,7 +46,7 @@ Then hit SDK Manager, which will lead us to a screen where we can pick the SDKs 
 
 From there, hit Launch Standalone SDK Manager in the bottom left corner.
 
-![Standalone SDK Manager](http://i.imgur.com/undefined.png)
+![Standalone SDK Manager](http://i.imgur.com/5T9DCiR.png)
 
 From there, select these packages:
 
@@ -72,4 +72,3 @@ You can go ahead and hit install to install the packages. Your Android Studio is
 # Cloning this Repository
 
 head to the github section lol.
-
