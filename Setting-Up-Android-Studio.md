@@ -46,7 +46,7 @@ Then hit SDK Manager, which will lead us to a screen where we can pick the SDKs 
 
 From there, hit Launch Standalone SDK Manager in the bottom left corner.
 
-![Standalone SDK Manager](https://i.gyazo.com/f304533769959673369dd2682e3db8b9.png)
+![Standalone SDK Manager](http://i.imgur.com/undefined.png)
 
 From there, select these packages:
 
@@ -54,7 +54,7 @@ From there, select these packages:
 
  * `Android SDK Build-tools 21.1.2`
 
-* Under `Android 5.0.` (API 21):
+* Under `Android 5.0.1 (API 21)1:
 
  * `SDK Platform`
  * `Google APIs`
@@ -63,7 +63,11 @@ From there, select these packages:
 
  * `Google USB Driver`
 
-Then hit install and install the packages. Your Android Studio is all set up! Now we just need the project to open in it. 
+It'll look something like this, only with install not greyed out -- mine only is since I already have them installed.
+
+![SDKs Selected](http://i.imgur.com/8IiKGW9.png)
+
+You can go ahead and hit install to install the packages. Your Android Studio is all set up! Now we just need the project to open in it. 
 
 # Cloning this Repository
 
