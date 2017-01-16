@@ -54,7 +54,7 @@ From there, select these packages:
 
  * `Android SDK Build-tools 21.1.2`
 
-* Under `Android 5.0.1 (API 21)1:
+* Under `Android 5.0.1 (API 21)`:
 
  * `SDK Platform`
  * `Google APIs`
