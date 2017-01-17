@@ -69,6 +69,6 @@ It'll look something like this, only with install not greyed out -- mine only is
 
 You can go ahead and hit install to install the packages. Your Android Studio is all set up! Now we just need the project to open in it. 
 
-# Cloning this Repository
+# Getting this Repository
 
-head to the github section lol.
+To do that, you'll want to clone this repository to your computer. For instructions on how to do that, head over to one of the Github sections. 
