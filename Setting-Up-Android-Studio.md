@@ -75,4 +75,4 @@ To do that, you'll want to clone this repository to your computer. For instructi
 
 * [Github Using the commandline](https://github.com/blabel3/MicdsRobotics/wiki/Github-(Commandline))
 
-* [GUI] 
+* [Github using the GUI on Windows](https://github.com/blabel3/MicdsRobotics/wiki/Github-(GUI)) 
