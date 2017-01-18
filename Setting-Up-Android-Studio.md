@@ -63,6 +63,13 @@ From there, select these packages:
 
  * `Google USB Driver`
 
+I'd also recommend getting these, since they were needed last year, although they were not required this year:
+
+* Under `Android 4.4.2 (API 19)`:
+
+ * `SDK Platform`
+ * `Sources for Android SDK`
+
 It'll look something like this, only with install not greyed out -- mine only is since I already have them installed.
 
 ![SDKs Selected](http://i.imgur.com/8IiKGW9.png)
