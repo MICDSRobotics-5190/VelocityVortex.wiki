@@ -1,7 +1,7 @@
 # Making a fully Autonomous OpMode
 **_Important Documentation:_**
 
-* `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html`  or `http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html`_(Everything)_
+* `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html`  or `http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html` _(Everything)_
 * `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/com/qualcomm/robotcore/eventloop/opmode/LinearOpMode.html` _(TeleOp)_
 
 (Usually, it's a good idea to start with creating TeleOp)
