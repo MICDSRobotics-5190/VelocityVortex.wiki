@@ -78,8 +78,6 @@ You can go ahead and hit install to install the packages. Your Android Studio is
 
 # Getting this Repository
 
-To do that, you'll want to clone this repository to your computer. For instructions on how to do that, head over to one of the Github sections:
+To do that, you'll want to clone this repository to your computer. For instructions on how to do that, head over our section on setting up Github and learning some basic functions for it.
 
-* [Github Using the commandline](https://github.com/blabel3/MicdsRobotics/wiki/Github-(Commandline))
-
-* [Github using the GUI on Windows](https://github.com/blabel3/MicdsRobotics/wiki/Github-(GUI)) 
+* [Getting started with Github](https://github.com/blabel3/MicdsRobotics/wiki/Github---Getting-Started)
