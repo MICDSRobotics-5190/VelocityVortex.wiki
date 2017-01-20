@@ -1,7 +1,7 @@
 # Making a Driver-Controlled OpMode
 **_Important Documentation:_**
 
-* `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html` _(Everything)_
+* `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/index.html` or `http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html` _(Everything)_
 * `file:///C:/Users/<YOUR_USERNAME>/Documents/GitHub/MicdsRobotics/ftc_app-master/doc/javadoc/com/qualcomm/robotcore/eventloop/opmode/OpMode.html` _(TeleOp)_
 
 ## Import Statements
