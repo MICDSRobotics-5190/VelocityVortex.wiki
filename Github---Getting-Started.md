@@ -30,9 +30,10 @@ This command will tell you what you changed.
 
 #'Publishing' these changes
 Now, to send these changes to the repository, there are three phases:
-*Adding files to comitt
-	*git add {file names}
-*Making the commit locally
-	*git commit -m "{insert commit comment here}"
-*Push local commit to remote repository
-	*git push
++Adding files to comitt
+	+git add {file names}
++Making the commit locally
+	+git commit -m "{insert commit comment here}"
++Push local commit to remote repository
+	+git push
+1. Adding files to commit
