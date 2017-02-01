@@ -153,7 +153,13 @@ All that's left is to call `telemtry.update();`. During Autonomous, it will upda
 
 ### Moving the Robot
 
+You move the robot the same way that you would in TeleOp, but this time you can't use the gamepad to cause things to happen. Instead, you will want to write your code based off of sensor data (including motor encoders), time, or perhaps another system entirely.
 
+* Sensor Data: There is a huge amount of sensors to use for this, that I couldn't explain them all. Luckily, FTC provided all of the documentation for them in the links at the top of the guide. They also made sample OpModes using many of the sensors in `ftc_app-master\FtcRobotController\src\main\java\org\firstinspires\ftc\robotcontroller\external\samples` that can help demonstrate how to use them effectively.
+
+* Encoders: Encoders are a good idea, especially paired with a gyroscope or other sensor to make sure turns are handled effectively. Depending on which mode you want it to run in (USING_ENCODERS or RUN_TO_POSITION), you will set it's taregt position and it's power. Then you will stop it.
+
+* Time: Using time is pretty easy. You just set the motors to your desired power level, then call `sleep()` for however many seconds you want it to do that. The downside is that you have to time every distance you want it to go, which could change if the robot's hardware changes or if you bump into something while the autonomous program is running. Generally, this method isn't very accurate at all so it's not the best decision to _only_ use this. 
 
 ## Recap
 
