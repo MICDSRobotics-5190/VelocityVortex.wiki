@@ -4,7 +4,15 @@ Configuration files are needed so that the robot knows how to interact with all 
 
 ## Getting to the Configuration Editor
 
-JUst hit the button on the phone lmao
+In either the Robot Controller app or the Driver Station app, click the three dots in the top right corner to open the menu.
+
+![Driver Station](http://i.imgur.com/sjxfnFP.png)
+
+![Driver Station Menu](http://i.imgur.com/RftdjKF.png)
+
+From there, you want to hit "Configure Robot", which will send you to the configuration manager. Here you can make new configurations, delete old ones, edit ones, and activate different ones you're using. To make a new file, you have to connect the Robot Controller phone to the Core Power Distribution Module and turn it on while connected to all of the other modules, then hit `New`, and then scan for the hardware connected to the robot. 
+
+![Inside Configuration](http://i.imgur.com/5uFrAFw.png)
 
 ## Using the Editor
 
