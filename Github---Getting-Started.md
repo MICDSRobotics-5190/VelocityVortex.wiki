@@ -1,8 +1,8 @@
-#How to Github
+# How to Github
 
 [Github](https://github.com) is a very powerful tool used to collaborate on code. Now you can just use the desktop version of github, but today we'll learn the command prompt way
 
-#Getting Started
+# Getting Started
 You will need Git for Windows [Click here to go to the installer for windows](https://git-scm.com/download/win)
 
 Think of Github as a remote storage space, like Google Drive for code. Except in this case, we will be using Git Bash to control the flow of work. To start, search and open Git Bash on you computer.
@@ -17,7 +17,7 @@ git clone https://github.com/blabel3/MicdsRobotics.git
 
 That first part 'git' tells the bash that we want to use the git and clone makes a copy of the desired repository
 
-#Next Steps
+# Next Steps
 Now open up the file and make a change.
 
 Right click the File Explorer and click 'open git bash here'
@@ -28,12 +28,12 @@ git status
 ```
 This command will tell you what you changed.
 
-#'Publishing' these changes
+# Publishing these changes
 Now, to send these changes to the repository, there are three phases:
-+Adding files to comitt
-	+git add {file names}
-+Making the commit locally
-	+git commit -m "{insert commit comment here}"
-+Push local commit to remote repository
-	+git push
+1. Adding files to commit
+	* git add {file names}
+2. Making the commit locally
+	* git commit -m "{insert commit comment here}"
+3. Push local commit to remote repository
+	* git push
 1. Adding files to commit
