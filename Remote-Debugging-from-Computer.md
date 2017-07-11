@@ -26,7 +26,7 @@ also,
 adb get-state
 ```
 might also be of assistance.
-##Usage
+## Usage
 This connection will act as a regular USB connection. So treat it if it were plugged into your computer.
 
 [More Info Here](https://developer.android.com/studio/command-line/adb.html#Enabling)
